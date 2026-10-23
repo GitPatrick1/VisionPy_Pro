@@ -5,6 +5,11 @@ from PyQt6.QtWidgets import QApplication
 from PyQt6.QtCore import Qt
 from MainWindow import MainWindow
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 def main():
     # Assicurati che le directory necessarie esistano
     os.makedirs(os.path.expanduser("~/VisionPy_Pro/photos"), exist_ok=True)
